@@ -1,0 +1,513 @@
+/* FA Schibsted Grotesk — Schibsted Grotesk variable (OFL), self-hosted. */
+@font-face {
+  font-family: "FA Schibsted Grotesk";
+  src: url("/fonts/SchibstedGrotesk-latin.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "FA Schibsted Grotesk";
+  src: url("/fonts/SchibstedGrotesk-latin-ext.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "FA Schibsted Grotesk";
+  src: url("/fonts/SchibstedGrotesk-latin-italic.woff2") format("woff2");
+  font-weight: 400 900;
+  font-style: italic;
+  font-display: swap;
+}
+/* metric-matched fallbacks so the swap does not shift layout */
+@font-face {
+  font-family: "FA Schibsted Fallback";
+  src: local("Arial");
+  size-adjust: 100.5%;
+  ascent-override: 96%;
+  descent-override: 26%;
+}
+@font-face {
+  font-family: "FA Schibsted Fallback Android";
+  src: local("Roboto");
+  size-adjust: 99%;
+  ascent-override: 96%;
+  descent-override: 26%;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   OMGX AI — white / engineering blue / signal red, set in Lexend.
+   Surfaces are paper-white with a fine engineering grid; light is placed in
+   corners, never as a full-bleed sky. Navy holds the engineering interludes.
+   Red marks loss, fault and attention only.
+   ========================================================================== */
+
+:root {
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --nav-h: 72px;
+  --font-sans: "FA Schibsted Grotesk", "FA Schibsted Fallback", "FA Schibsted Fallback Android", system-ui, sans-serif;
+  --font-display: var(--font-sans);
+  --font-mono: var(--font-sans);
+  /* warm light tone (#ece7df) — the text colour on every dark surface */
+  --cream: #ece7df;
+  --r-btn: 12px;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  /* Base text: FA Schibsted Grotesk 16 / 24, weight 400, +0.16px tracking. */
+  body {
+    @apply bg-white text-ink antialiased;
+    font-family: var(--font-sans);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0.16px;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: rgba(229, 72, 77, 0.2);
+  }
+  :focus-visible {
+    outline: 2px solid #3d7bff;
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
+  img,
+  svg,
+  canvas {
+    display: block;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-site px-5 sm:px-8;
+  }
+  /* Display: Schibsted Grotesk 600, tight tracking, leading kept open enough that descenders never clip. */
+  .display {
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+  }
+  .h-section {
+    @apply display text-[clamp(1.85rem,3.3vw,2.85rem)];
+  }
+  .h-card {
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+  }
+  .lead {
+    @apply text-[clamp(0.98rem,1.15vw,1.08rem)] leading-[1.7] text-soft;
+  }
+  .eyebrow {
+    @apply text-[10.5px] font-medium uppercase tracking-[0.14em];
+  }
+  .chip {
+    @apply inline-flex items-center rounded-[8px] border border-line bg-white px-2.5 py-1 text-[10.5px] font-medium uppercase tracking-[0.08em] text-soft;
+  }
+  .chip-dark {
+    @apply inline-flex items-center rounded-[8px] border border-white/10 bg-white/[0.06] px-2.5 py-1 text-[10.5px] font-medium uppercase tracking-[0.08em] text-cream/75;
+  }
+  .card {
+    @apply rounded-[20px] border border-line/80 bg-white shadow-card;
+  }
+  .card-dark {
+    @apply rounded-[20px] border border-white/10 bg-white/[0.045] backdrop-blur-md;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Atmospheres
+   -------------------------------------------------------------------------- */
+
+/* Fine engineering grid, faded toward the edges. */
+.grid-fade {
+  background-image:
+    linear-gradient(rgba(36, 91, 219, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(36, 91, 219, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 75% 70% at 50% 35%, #000 30%, transparent 85%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 35%, #000 30%, transparent 85%);
+}
+
+/* Home opener: paper white, a blue lamp top-right, a faint red trace bottom-left. */
+.bg-hero {
+  background:
+    radial-gradient(38% 46% at 88% 6%, rgba(61, 123, 255, 0.16), transparent 72%),
+    radial-gradient(30% 34% at 4% 96%, rgba(229, 72, 77, 0.08), transparent 72%),
+    linear-gradient(180deg, #fbfcfe 0%, #ffffff 60%, #f6f8fc 100%);
+}
+
+/* Secondary opener: same paper, lamp on the left this time. */
+.bg-masthead {
+  background:
+    radial-gradient(34% 60% at 0% 0%, rgba(61, 123, 255, 0.14), transparent 72%),
+    radial-gradient(24% 40% at 100% 100%, rgba(229, 72, 77, 0.06), transparent 72%),
+    linear-gradient(180deg, #fbfcfe 0%, #ffffff 100%);
+}
+
+/* Deep navy engineering interlude. */
+.bg-night {
+  background:
+    radial-gradient(40% 50% at 100% 0%, rgba(61, 123, 255, 0.22), transparent 70%),
+    linear-gradient(180deg, #061326 0%, #07172d 100%);
+}
+
+/* Navy with a red edge light in the corner — used right after a white chapter. */
+.bg-night-red {
+  background:
+    radial-gradient(30% 40% at 0% 0%, rgba(229, 72, 77, 0.18), transparent 70%),
+    radial-gradient(40% 50% at 100% 100%, rgba(61, 123, 255, 0.2), transparent 70%),
+    linear-gradient(180deg, #061326 0%, #07172d 100%);
+}
+
+.bg-mist {
+  background: linear-gradient(180deg, #ffffff 0%, #f4f7fd 100%);
+}
+
+.bg-blush {
+  background:
+    radial-gradient(30% 40% at 100% 0%, rgba(229, 72, 77, 0.07), transparent 70%),
+    #fbfbfc;
+}
+
+/* Closing band: navy, a single blue lamp low on the right. */
+.bg-closer {
+  background:
+    radial-gradient(45% 70% at 100% 0%, rgba(61, 123, 255, 0.24), transparent 70%),
+    radial-gradient(25% 40% at 0% 30%, rgba(229, 72, 77, 0.1), transparent 70%),
+    #07172d;
+}
+
+/* Blueprint grid used behind technical drawings. */
+.bg-blueprint {
+  background-image:
+    linear-gradient(rgba(36, 91, 219, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(36, 91, 219, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.bg-blueprint-dark {
+  background-image:
+    linear-gradient(rgba(169, 198, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(169, 198, 255, 0.07) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* --------------------------------------------------------------------------
+   Gradient text — padded so descenders (g, y, p) are painted, not clipped.
+   -------------------------------------------------------------------------- */
+@keyframes text-flow {
+  to {
+    background-position: 200% 50%;
+  }
+}
+.text-signal,
+.text-engine,
+.text-moon {
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding: 0 0.04em 0.16em 0;
+  margin: 0 -0.04em -0.16em 0;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.text-signal {
+  background-image: linear-gradient(100deg, #e5484d 0%, #ff7a7f 30%, #c8323a 60%, #e5484d 100%);
+  background-size: 200% 100%;
+  animation: text-flow 6s linear infinite;
+}
+/* Brand accent: blue into red. Static, so a phrase split into word spans can share one gradient. */
+.text-engine {
+  background-image: linear-gradient(90deg, #1f4fe0 0%, #3d6cf5 38%, #e5484d 100%);
+  background-image: linear-gradient(90deg in oklab, #1f4fe0 0%, #3d6cf5 38%, #e5484d 100%);
+  background-repeat: no-repeat;
+}
+.text-moon {
+  background-image: linear-gradient(180deg, #ece7df 0%, #cfdcf5 100%);
+}
+
+/* Handwritten annotation (hero) */
+.font-hand {
+  font-family: "Caveat", "Segoe Script", cursive;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Loops (all disabled under reduced motion)
+   -------------------------------------------------------------------------- */
+@keyframes marquee {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 46s linear infinite;
+}
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--r, 0deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(var(--r, 0deg));
+  }
+}
+.bob {
+  animation: bob 6.5s ease-in-out infinite;
+}
+
+@keyframes ping-soft {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+.ping-soft {
+  animation: ping-soft 2.4s ease-out infinite;
+}
+
+@keyframes dash-flow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+.dash-flow {
+  animation: dash-flow 1.6s linear infinite;
+}
+
+/* timer bar used by the auto-advancing selectors */
+@keyframes fill-x {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.timer-bar {
+  transform-origin: left center;
+  animation: fill-x var(--dur, 5s) linear forwards;
+}
+.timer-paused .timer-bar {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .marquee-track,
+  .bob,
+  .ping-soft,
+  .dash-flow,
+  .text-signal,
+  .text-engine,
+  .timer-bar {
+    animation: none !important;
+  }
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 200;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: #061326;
+  color: #fff;
+  font-size: 14px;
+  transition: top 0.2s var(--ease);
+}
+.skip-link:focus {
+  top: 16px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+/* ==========================================================================
+   Halftone Wordmark Footer
+   ========================================================================== */
+.hf {
+  position: relative;
+  width: 100%;
+  min-height: clamp(480px, 46vw, 620px);
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--cream);
+  background: #07172d;
+  -webkit-font-smoothing: antialiased;
+}
+.hf canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.hf-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.hf-inner {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(48px, 6vw, 80px);
+}
+.hf-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.9;
+}
+.hf-top > * {
+  min-width: 0;
+}
+.hf-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
+  text-transform: none;
+}
+.hf-logo .hf-mark {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  padding: 5px;
+  border-radius: 11px;
+  background: #fff;
+}
+.hf-logo span:last-child {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--cream);
+}
+.hf-brand > strong {
+  display: block;
+  font-weight: 500;
+  color: var(--cream);
+}
+.hf-brand > span {
+  display: block;
+  color: rgba(236, 231, 223, 0.72);
+}
+.hf-brand > .hf-tag {
+  margin-top: 12px;
+  color: #ff9ca1;
+}
+.hf-col h2 {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  color: #8fb0ff;
+}
+.hf-col a,
+.hf-up {
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.84;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  transition: opacity 220ms ease, color 220ms ease, background-size 300ms var(--ease);
+}
+.hf-col a:hover,
+.hf-up:hover,
+.hf-col a:focus-visible,
+.hf-up:focus-visible {
+  opacity: 1;
+  color: #ff9ca1;
+  background-size: 100% 1px;
+}
+.hf-addr {
+  display: block;
+  color: rgba(236, 231, 223, 0.78);
+}
+.hf-rule {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-top: clamp(24px, 3vw, 40px);
+  padding-top: 14px;
+  border-top: 0.5px solid rgba(148, 180, 255, 0.22);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.hf-up {
+  min-height: 40px;
+}
+@media (max-width: 760px) {
+  .hf-top {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 24px;
+  }
+  .hf-brand {
+    grid-column: 1 / -1;
+  }
+  .hf {
+    min-height: 640px;
+    padding-bottom: 24vw;
+  }
+  .hf-rule {
+    flex-wrap: wrap;
+  }
+}
