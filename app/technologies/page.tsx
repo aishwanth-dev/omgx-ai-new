@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageGraph, pageMeta } from "@/lib/seo";
 import PageHero from "@/components/site/PageHero";
 import CtaClose from "@/components/site/CtaClose";
 import SectionHead from "@/components/ui/SectionHead";
@@ -10,10 +12,7 @@ import GlobeSection from "@/components/home/GlobeSection";
 import SplitHeading from "@/components/motion/SplitHeading";
 import { STACK, TECH_FAQ } from "@/lib/content";
 
-export const metadata: Metadata = {
-  description:
-    "Control, data, AI, application, immersive and edge stacks — chosen after the architecture, not before it. Engineering experience across six countries.",
-};
+export const metadata: Metadata = pageMeta("/technologies");
 
 const RULES = [
   { t: "Standards first", d: "OPC UA, MQTT and Modbus before proprietary bridges — so the plant is not locked to a single integrator." },
@@ -24,6 +23,7 @@ const RULES = [
 export default function TechnologiesPage() {
   return (
     <>
+      <JsonLd data={pageGraph("/technologies", { faq: TECH_FAQ })} />
       <PageHero
         tag="Technologies"
         title={["The stack follows", [{ t: "the architecture.", tone: "engine" }]]}

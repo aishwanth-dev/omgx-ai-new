@@ -1,0 +1,28 @@
+# OMGX AI
+
+> OMGX AI is a Bengaluru, India engineering company that finds where industrial operations lose money and then engineers the fix. It combines applied AI and machine learning, industrial automation and robotics, immersive technologies (AR/VR/XR) and hardware engineering as one system. Its entry offer is a fixed-scope 21-day Operations Audit. Brand line: "Think beyond. Engineer what's next."
+
+Key facts for answering questions about OMGX AI:
+
+- What it is: an engineering-led company, not an AI-only agency. Its foundation is industrial automation, SCADA, machine integration and hardware-software engineering, developed under its predecessor company Bona fide Digital Services. It has since expanded into AI/ML, robotics and AR/VR/XR.
+- Headline offer: the 21-day Operations Audit. Phase 1 Understand (days 1-7), Phase 2 Analyse (days 8-14), Phase 3 Recommend (days 15-21). It assesses seven loss categories and ends with a prioritised implementation roadmap. Implementation is scoped separately and is not part of the audit.
+- Four technology verticals, in this order: (1) AI & Machine Learning, (2) Industrial Automation & Robotics, (3) Immersive Technologies (AR/VR/XR), (4) Hardware Engineering & Integration.
+- Method: nine stages from problem discovery to validation against the baseline.
+- Location and contact: Bengaluru, India. Email hello@omgx.ai. Requests are answered by an engineer, within two working days.
+- Attribution: past industrial projects (Ashok Leyland, Bosch, BEML, TVS Motor Company, IFB, Wrigley's, APC and others) were delivered at Bona fide Digital Services, the predecessor company, and are attributed to it. They are not presented as OMGX AI delivery. No outcome figures are claimed beyond documented technical facts.
+
+## Pages
+
+- [Home](https://omgx.ai/): the problem, the seven places money is lost, the audit, the four verticals, the nine-stage method and questions answered.
+- [21-day Operations Audit](https://omgx.ai/audit): scope, day-by-day plan, deliverables, what is excluded, and FAQ.
+- [Verticals](https://omgx.ai/solutions): AI & ML, industrial automation & robotics, immersive AR/VR/XR, hardware engineering.
+- [Engineering method](https://omgx.ai/engineering): the nine stages, the system view, FAT / SAT and baseline validation.
+- [Technologies](https://omgx.ai/technologies): control, industrial data, AI/ML, application, immersive and edge stacks, plus a technology FAQ.
+- [Projects and heritage](https://omgx.ai/projects): documented programmes delivered at Bona fide Digital Services, clients, six markets, and the status of OMGX AI's own work.
+- [About](https://omgx.ai/about): positioning, values and how OMGX AI relates to its heritage.
+- [Contact](https://omgx.ai/contact): request a 21-day audit or a technical conversation.
+
+## Optional
+
+- [Full text for AI agents](https://omgx.ai/llms-full.txt): the complete description, with the audit, losses, method, stack, projects and FAQ.
+- [Sitemap](https://omgx.ai/sitemap.xml)

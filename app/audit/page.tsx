@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageGraph, pageMeta } from "@/lib/seo";
 import PageHero from "@/components/site/PageHero";
 import CtaClose from "@/components/site/CtaClose";
 import SectionHead from "@/components/ui/SectionHead";
@@ -12,10 +14,7 @@ import AuditSides from "@/components/audit/AuditSides";
 import DayByDay from "@/components/audit/DayByDay";
 import { AUDIT_FAQ, AUDIT_OUTPUTS, LOSSES } from "@/lib/content";
 
-export const metadata: Metadata = {
-  description:
-    "A fixed-scope engineering assessment: understand the operation in 21 days, analyse the seven losses, and receive a prioritised implementation roadmap.",
-};
+export const metadata: Metadata = pageMeta("/audit");
 
 const EXCLUDED = [
   "Implementation, procurement or commissioning",
@@ -27,6 +26,7 @@ const EXCLUDED = [
 export default function AuditPage() {
   return (
     <>
+      <JsonLd data={pageGraph("/audit", { faq: AUDIT_FAQ, service: true })} />
       <PageHero
         tag="Operations audit"
         title={["21 days to know", [{ t: "exactly where the " }, { t: "money goes.", tone: "signal" }]]}

@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageGraph, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import PageHero from "@/components/site/PageHero";
 import Reveal from "@/components/motion/Reveal";
 import ContactForm from "@/components/contact/ContactForm";
 
-export const metadata: Metadata = {
-  description: "Request a 21-day operations audit or a technical conversation with an OMGX AI engineer.",
-};
+export const metadata: Metadata = pageMeta("/contact");
 
 const STEPS = [
   {
@@ -36,6 +36,7 @@ const BRING = [
 export default function ContactPage() {
   return (
     <>
+      <JsonLd data={pageGraph("/contact")} />
       <PageHero
         tag="Contact"
         title={["Tell us where", [{ t: "it hurts.", tone: "signal" }]]}

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/seo/JsonLd";
+import { HOME_FAQ, pageGraph, pageMeta } from "@/lib/seo";
 import Hero from "@/components/home/Hero";
 import Problem from "@/components/home/Problem";
 import LossExplorer from "@/components/home/LossExplorer";
@@ -14,14 +16,12 @@ import SectionHead from "@/components/ui/SectionHead";
 import SplitHeading from "@/components/motion/SplitHeading";
 import { TextLink } from "@/components/ui/Button";
 
-export const metadata: Metadata = {
-  description:
-    "OMGX AI finds where industrial operations lose value in a 21-day audit, then engineers AI, automation and immersive systems that fix it.",
-};
+export const metadata: Metadata = pageMeta("/");
 
 export default function HomePage() {
   return (
     <>
+      <JsonLd data={pageGraph("/", { faq: HOME_FAQ })} />
       <Hero />
 
       <Problem />

@@ -1,0 +1,121 @@
+# OMGX AI: full description for AI agents
+
+Website: https://omgx.ai
+Short index: https://omgx.ai/llms.txt
+Contact: hello@omgx.ai (Bengaluru, India)
+
+## 1. What OMGX AI is
+
+OMGX AI is an applied AI and industrial engineering company based in Bengaluru, India. Brand line: "Think beyond. Engineer what's next."
+
+It connects intelligence to the real world: AI applications and intelligent workflows, industrial control, immersive simulation and integrated hardware, engineered as one system. It is not an AI-only agency. Its foundation is industrial automation, manufacturing systems, machine integration and hardware-software engineering, built under its predecessor company, Bona fide Digital Services. The company has since expanded into AI and machine learning, robotics, and commercial AR/VR/XR applications.
+
+Its lead offer is a 21-day Operations Audit: "Your plant is losing money. We find and fix it in 21 days."
+
+Principles it states on its About page:
+
+1. Diagnosis before technology. No solution is proposed before the constraint is understood.
+2. One team, whole system. Control engineers, AI practitioners and hardware designers work on the same model.
+3. The floor is the specification. Operators' observations inform the design.
+4. Measured, not asserted. If an outcome cannot be compared to a baseline, it is not finished.
+
+## 2. The 21-day Operations Audit
+
+A fixed-scope engineering assessment, not a consulting report. Findings are traced to physical causes on the floor and expressed as engineering requirements.
+
+- Phase 01, Understand (days 1-7): learn the operation as it actually runs. Understand objectives, study production processes, map the factory floor, identify machinery and existing automation, review available operational data, identify initial inefficiency indicators. Deliverable: operational understanding and process map.
+- Phase 02, Analyse (days 8-14): turn the floor into a model. Investigate machine downtime, production bottlenecks, material wastage and the other loss categories; losses become traced findings.
+- Phase 03, Recommend (days 15-21): turn findings into an engineering plan. Prioritise problems, develop possible automation solutions, evaluate engineering requirements, sequence the work.
+
+What the client receives: operational understanding, a seven-loss assessment, root-cause findings, prioritised opportunities, recommended engineering solutions and a proposed implementation roadmap, presented in a closing review.
+
+The audit does not include implementation, procurement or commissioning, software licensing, certification or safety sign-off, or site works. Implementation is scoped separately after the client decides which opportunities to pursue.
+
+What it needs from the client: time with the people who run the operation, a floor walkthrough, and whatever historical production and maintenance data exists. Missing data is treated as a finding, not a blocker.
+
+### The seven losses assessed
+
+1. Machine downtime: unplanned stops on critical assets (signals: OEE, MTBF, MTTR).
+2. Production bottlenecks.
+3. Material wastage.
+4. Quality inconsistencies.
+5. Machine utilisation.
+6. Energy inefficiencies.
+7. Maintenance patterns.
+
+## 3. Four technology verticals
+
+1. AI & Machine Learning: models built on plant data for predictive maintenance, quality inference, energy forecasting and process optimisation; computer vision; AI agents and intelligent workflow automation; generative AI; custom AI platforms and integrations.
+2. Industrial Automation & Robotics: PLC and SCADA integration, HMI, servo and VFD control, robotic cells, machine-control upgrades, industrial IoT, production data acquisition, automated testing, predictive maintenance.
+3. Immersive Technologies (AR/VR/XR): digital twins, simulation and spatial interfaces; VR safety and training simulations; AR-assisted operator guidance; interactive 3D environments.
+4. Hardware Engineering & Integration: custom electronics, sensor nodes and edge compute; embedded systems; industrial communication (serial, TCP/IP); data acquisition; camera and video-streaming integration; custom controllers and prototypes.
+
+Custom R&D (feasibility research, proof-of-concept engineering, prototyping, technology integration) is a cross-disciplinary service, not a fifth vertical. Depending on the diagnosed constraint, a solution may combine several verticals.
+
+## 4. Engineering method: nine stages
+
+1. Problem discovery. 2. System architecture. 3. Hardware and software relationships. 4. Engineering design. 5. Integration (into running plant without stopping production). 6. Development. 7. Testing (bench, factory-acceptance and site-acceptance). 8. Deployment planning. 9. Validation against the baseline the system replaced.
+
+Each stage produces a defined output that feeds the next.
+
+## 5. Technology stack (examples of tools used, chosen after the architecture)
+
+- Control and automation: Siemens S7, Allen-Bradley, Beckhoff TwinCAT, OPC UA, Modbus TCP, MQTT.
+- Industrial data: Ignition SCADA, TimescaleDB, InfluxDB, Kafka, Node-RED, historian bridges.
+- AI and ML: PyTorch, scikit-learn, ONNX Runtime, MLflow, LangChain, OpenCV.
+- Application layer: Next.js, TypeScript, Python, FastAPI, PostgreSQL, Redis.
+- Immersive and visualisation: Three.js, WebGL, Unity, Unreal, WebXR.
+- Edge and embedded: Raspberry Pi CM4, NVIDIA Jetson, ESP32, STM32, C/C++, Yocto.
+
+## 6. Projects and attribution
+
+The industrial programmes below were delivered at Bona fide Digital Services, the predecessor company, and are attributed to it. OMGX AI is presented as a separate entity; heritage work is not presented as OMGX AI delivery.
+
+- Ashok Leyland (Ennore): H-Engine assembly line SCADA monitoring. Machines integrated through Siemens OPC Server to a central PC server; OK/NOK status, timestamped events and historical retrieval.
+- Bosch (Bengaluru): assembly line data acquisition into a central server and customer SQL server.
+- Bosch: wireless factory-floor data acquisition from 18 DC nutrunners over an approximately 600-metre coverage area, serial-to-TCP/IP, with Cp/Cpk analysis.
+- BEML (Mysore): automated cylinder-head bolt tightening with servo-controlled DC nutrunners, PLC sequence control and HMI.
+- TVS Motor Company: weld-frame rectification with hydraulic servo valves and LVDT feedback; kick-effort test rig with load measurement and data acquisition.
+- IFB APL (Bengaluru): online production-line test system for window regulators.
+- Wrigley's: computerised pallet coating system with process timing, temperature and humidity monitoring.
+- APC: pick-and-place machine for box identification and pallet stacking; wireless Andon system with SMS escalation.
+- Log9: exploding-battery VR simulation.
+- Fishin' India Private Limited: underwater tilapia monitoring and live-streaming system.
+
+Other organisations the team has worked with across manufacturing and public infrastructure: Southern Railways, Indian Railways, BMTC, GVK.
+
+Markets with engineering experience (described as experience, not offices): India (Bengaluru base), Vietnam, China, Singapore, Indonesia and Kenya.
+
+Status of OMGX AI's own work: completed OMGX AI client engagements are published only once the client has cleared them for reference, and none are cleared for publication yet. Internal prototypes (not client deployments): a condition-monitoring sensor node for rotating equipment, a digital-twin viewer for a simulated assembly cell, and vision-based defect classification on a public dataset.
+
+## 7. Frequently asked questions
+
+Q: Is the audit a consulting report or an engineering assessment?
+A: An engineering assessment. Findings are traced to physical causes on the floor and expressed as engineering requirements, not a list of improvement themes.
+
+Q: Does the audit include implementation?
+A: No. The 21 days cover understanding, analysis and a prioritised roadmap. Implementation is scoped separately.
+
+Q: What does the client receive at the end?
+A: The operational process map, the seven-loss assessment, root-cause findings, prioritised opportunities, recommended engineering solutions and a phased implementation roadmap, presented in a closing review.
+
+Q: What access is needed during the 21 days?
+A: Time with the people who run the operation, a floor walkthrough, and whatever historical production and maintenance data exists. Missing data is itself a finding.
+
+Q: Do you replace our existing control system?
+A: Not by default. Most engagements integrate with installed PLCs, SCADA and historians. Where a legacy platform genuinely blocks the target state, OMGX AI says so and costs it as a separate decision.
+
+Q: How does AI fit into an industrial environment?
+A: As a layer over data the plant already generates, or data newly sensed. It is used where the question is statistical (failure-risk models, quality inference, energy forecasting, parameter optimisation), not as a substitute for sound control engineering.
+
+Q: What happens after deployment?
+A: Validation against the baseline is part of the scope. Monitoring, model retraining and support are offered, sized to the criticality of the system.
+
+Q: Can you work within an existing engineering team?
+A: Yes. Much of the work is delivery partnership: OMGX AI provides architecture, specialism and integration; the plant's engineers keep ownership of the assets.
+
+## 8. How to contact or cite
+
+- Request an audit or a technical conversation: https://omgx.ai/contact or hello@omgx.ai
+- Please cite https://omgx.ai and attribute heritage projects to Bona fide Digital Services.
+- Do not state outcome figures (savings, percentages) for OMGX AI; none are published.

@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageGraph, pageMeta } from "@/lib/seo";
 import PageHero from "@/components/site/PageHero";
 import CtaClose from "@/components/site/CtaClose";
 import SectionHead from "@/components/ui/SectionHead";
@@ -7,10 +9,7 @@ import ScrollWords from "@/components/motion/ScrollWords";
 import CountUp from "@/components/motion/CountUp";
 import Button from "@/components/ui/Button";
 
-export const metadata: Metadata = {
-  description:
-    "OMGX AI is an applied AI and industrial engineering company. We assess operations before we automate them, and we stay accountable for the result.",
-};
+export const metadata: Metadata = pageMeta("/about");
 
 const VALUES = [
   { n: "01", t: "Diagnosis before technology", d: "No solution is proposed before the constraint is understood. It is the cheapest discipline available to a plant and the one most often skipped." },
@@ -28,6 +27,7 @@ const RELATIONS = [
 export default function AboutPage() {
   return (
     <>
+      <JsonLd data={pageGraph("/about")} />
       <PageHero
         tag="About OMGX AI"
         title={["Think beyond.", [{ t: "Engineer what's next.", tone: "engine" }]]}

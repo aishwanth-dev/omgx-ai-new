@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageGraph, pageMeta } from "@/lib/seo";
 import PageHero from "@/components/site/PageHero";
 import CtaClose from "@/components/site/CtaClose";
 import SectionHead from "@/components/ui/SectionHead";
@@ -10,14 +12,12 @@ import { COUNTRIES, OMGX_STATUS } from "@/lib/content";
 import LogoTrack from "@/components/site/LogoTrack";
 import { SHORT } from "@/lib/site";
 
-export const metadata: Metadata = {
-  description:
-    "Projects delivered by Bona fide Digital Services, our previous company — and the current status of OMGX AI work. Clearly attributed, nothing invented.",
-};
+export const metadata: Metadata = pageMeta("/projects");
 
 export default function ProjectsPage() {
   return (
     <>
+      <JsonLd data={pageGraph("/projects")} />
       <PageHero
         tag="Projects & heritage"
         title={["A delivery record,", [{ t: "honestly attributed.", tone: "engine" }]]}

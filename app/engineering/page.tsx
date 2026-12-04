@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageGraph, pageMeta } from "@/lib/seo";
 import PageHero from "@/components/site/PageHero";
 import CtaClose from "@/components/site/CtaClose";
 import SectionHead from "@/components/ui/SectionHead";
@@ -7,10 +9,7 @@ import { TextLink } from "@/components/ui/Button";
 import NineStages from "@/components/home/NineStages";
 import SystemLayers from "@/components/engineering/SystemLayers";
 
-export const metadata: Metadata = {
-  description:
-    "A nine-stage method that treats hardware, software, control and AI as one system — designed, integrated, tested and validated in the plant.",
-};
+export const metadata: Metadata = pageMeta("/engineering");
 
 const PRINCIPLES = [
   { n: "01", t: "Design against the environment", d: "Temperature, vibration, dust, shift patterns and service access are design inputs. A system that only works in a lab is not a system." },
@@ -35,6 +34,7 @@ const ACCEPT = [
 export default function EngineeringPage() {
   return (
     <>
+      <JsonLd data={pageGraph("/engineering")} />
       <PageHero
         tag="Engineering"
         title={["Engineering", [{ t: "before automation.", tone: "engine" }]]}

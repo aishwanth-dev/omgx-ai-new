@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import JsonLd from "@/components/seo/JsonLd";
+import { pageGraph, pageMeta } from "@/lib/seo";
 import PageHero from "@/components/site/PageHero";
 import CtaClose from "@/components/site/CtaClose";
 import SectionHead from "@/components/ui/SectionHead";
@@ -8,10 +10,7 @@ import Button from "@/components/ui/Button";
 import Sketch from "@/components/visuals/Sketch";
 import VerticalRows from "@/components/solutions/VerticalRows";
 
-export const metadata: Metadata = {
-  description:
-    "Industrial automation, applied AI, immersive digital twins and embedded hardware — engineered as one system for real production environments.",
-};
+export const metadata: Metadata = pageMeta("/solutions");
 
 const DISCIPLINES = [
   { n: "01", title: "AI & Machine Learning", copy: "Models trained on the plant's own history, deployed where an operator can act on them.", art: "vision" },
@@ -41,6 +40,7 @@ const PATTERNS = [
 export default function SolutionsPage() {
   return (
     <>
+      <JsonLd data={pageGraph("/solutions")} />
       <PageHero
         tag="Solutions"
         title={["Four capabilities,", [{ t: "engineered as ", tone: "engine" }, { t: "one system.", tone: "engine" }]]}
