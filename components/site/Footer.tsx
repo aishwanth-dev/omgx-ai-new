@@ -23,7 +23,7 @@ const EXPLORE = [
 ];
 
 const COMPANY = [
-  { href: "/solutions", label: "Verticals" },
+  { href: "/solutions", label: "What we offer" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

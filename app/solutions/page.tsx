@@ -7,17 +7,14 @@ import SectionHead from "@/components/ui/SectionHead";
 import Reveal from "@/components/motion/Reveal";
 import SplitHeading from "@/components/motion/SplitHeading";
 import Button from "@/components/ui/Button";
+import Link from "next/link";
 import Sketch from "@/components/visuals/Sketch";
-import VerticalRows from "@/components/solutions/VerticalRows";
+import OfferRows from "@/components/offers/OfferRows";
+import Flagships from "@/components/offers/Flagships";
+import Benefits from "@/components/offers/Benefits";
+import { OFFERS } from "@/lib/offers";
 
 export const metadata: Metadata = pageMeta("/solutions");
-
-const DISCIPLINES = [
-  { n: "01", title: "AI & Machine Learning", copy: "Models trained on the plant's own history, deployed where an operator can act on them.", art: "vision" },
-  { n: "02", title: "Industrial Automation & Robotics", copy: "Control, SCADA and robotic cells integrated around the hardware a line already runs.", art: "scada" },
-  { n: "03", title: "Immersive Technologies (AR/VR/XR)", copy: "Spatial twins and live plant models that make state and flow readable at a glance.", art: "twin" },
-  { n: "04", title: "Hardware Engineering & Integration", copy: "Sensor nodes and edge devices built for the temperature, vibration and access of the site.", art: "data" },
-] as const;
 
 const PATTERNS = [
   {
@@ -42,45 +39,75 @@ export default function SolutionsPage() {
     <>
       <JsonLd data={pageGraph("/solutions")} />
       <PageHero
-        tag="Solutions"
-        title={["Four capabilities,", [{ t: "engineered as ", tone: "engine" }, { t: "one system.", tone: "engine" }]]}
-        lead="We do not sell a platform and fit the plant to it. The solution is assembled from control engineering, applied AI, immersive interfaces and custom hardware — whatever the diagnosis actually requires."
-        meta={["Industrial automation", "Applied AI", "Digital twins", "Embedded hardware"]}
+        tag="What we offer"
+        title={["Four verticals.", [{ t: "Engineered as one system.", tone: "engine" }]]}
+        lead="Artificial intelligence, industrial automation, immersive technologies and hardware engineering under one roof. We assemble the solution from whatever the diagnosis actually requires, and integrate it with the systems you already run."
+        meta={["AI & ML", "PLC / SCADA automation", "AR / VR / XR", "Hardware engineering"]}
       />
 
-      <section id="disciplines" className="bg-night-red py-20 text-cream sm:py-24">
+      <section id="verticals" className="bg-night-red py-20 text-cream sm:py-24">
         <div className="wrap">
           <SectionHead
             align="split"
             dark
             tone="red"
-            tag="Disciplines"
-            title={["Four disciplines.", [{ t: "One engineering mindset.", tone: "moon" }]]}
-            lead="We combine software intelligence with physical engineering. Each discipline stands on its own — the strongest work happens where they meet."
+            tag="Our four technology verticals"
+            title={["Pick a vertical.", [{ t: "See what we offer.", tone: "moon" }]]}
+            lead="Each vertical stands on its own. The strongest work happens where they meet: automation that feeds AI, AI that guides people through XR, and hardware that makes it all observable."
           />
           <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {DISCIPLINES.map((d, i) => (
-              <Reveal key={d.n} preset="up" delay={i * 0.08}>
-                <article className="group flex h-full flex-col rounded-[20px] bg-white/[0.05] p-5 ring-1 ring-white/10 transition-colors duration-500 hover:bg-white/[0.09]">
-                  <div className="bg-blueprint-dark relative h-40 rounded-[22px] bg-[#071631] ring-1 ring-white/10">
-                    <Sketch kind={d.art} dark />
-                    <span className="absolute right-3 top-3 font-mono text-[11px] text-red-coral">{d.n}</span>
+            {OFFERS.map((o, i) => (
+              <Reveal key={o.id} preset="up" delay={i * 0.08}>
+                <Link
+                  href={`#${o.id}`}
+                  className="group flex h-full flex-col rounded-[20px] bg-white/[0.05] p-5 ring-1 ring-white/10 transition-[background-color,transform] duration-500 hover:-translate-y-1 hover:bg-white/[0.09]"
+                >
+                  <div className="bg-blueprint-dark relative h-40 rounded-[16px] bg-[#071631] ring-1 ring-white/10">
+                    <Sketch kind={o.art} dark />
+                    <span className="absolute right-3 top-3 rounded-[7px] bg-red px-1.5 py-0.5 text-[10.5px] font-semibold text-cream">{o.n}</span>
                   </div>
-                  <h3 className="h-card mt-5 text-[18px]">{d.title}</h3>
-                  <p className="mt-2 text-[14.5px] leading-relaxed text-cream/65">{d.copy}</p>
-                </article>
+                  <h3 className="h-card mt-5 text-[18px] leading-snug">{o.title}</h3>
+                  <ul className="mt-3 flex flex-col gap-1.5">
+                    {o.items.map((it) => (
+                      <li key={it.t} className="flex gap-2 text-[13.5px] leading-snug text-cream/65">
+                        <span className="mt-[7px] h-1 w-1 shrink-0 rounded-full bg-blue-sky" aria-hidden="true" />
+                        {it.t}
+                      </li>
+                    ))}
+                  </ul>
+                  <span className="mt-auto inline-flex items-center gap-2 pt-5 text-[13.5px] font-medium text-cream">
+                    View details
+                    <svg className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-y-0.5" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                      <path d="M7 1.5v10.5M2.5 7.5 7 12l4.5-4.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </span>
+                </Link>
               </Reveal>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="bg-white py-16 sm:py-20">
+      <section className="bg-white py-12 sm:py-16" aria-label="What we offer, in detail">
         <div className="wrap">
-          <VerticalRows />
+          <OfferRows />
         </div>
       </section>
 
+      <section id="flagship" className="bg-mist scroll-mt-20 py-20 sm:py-24" aria-label="Flagship solutions">
+        <div className="wrap">
+          <SectionHead
+            align="split"
+            tag="Flagship solutions"
+            title={["Intelligence for", [{ t: "real industry.", tone: "signal" }]]}
+            lead="Same people. Smarter tools. Greater impact. Three solutions that bring our verticals together on the plant floor, for production, maintenance and training."
+          />
+          <div className="mt-6">
+            <Flagships />
+          </div>
+          <Benefits />
+        </div>
+      </section>
       <section className="bg-night py-20 text-cream sm:py-24">
         <div className="wrap">
           <SectionHead

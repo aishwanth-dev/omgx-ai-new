@@ -426,6 +426,8 @@
   background: #fff;
 }
 .hf-logo span:last-child {
+  flex-shrink: 0;
+  white-space: nowrap;
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--cream);
@@ -509,5 +511,44 @@
   }
   .hf-rule {
     flex-wrap: wrap;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Flagship scenes: conveyor boxes, spinning rollers, voice wave.
+   -------------------------------------------------------------------------- */
+@keyframes fx-box {
+  from { transform: translateX(10px); }
+  to { transform: translateX(400px); }
+}
+.fx-box {
+  animation: fx-box 7.6s linear infinite;
+}
+@keyframes fx-roll {
+  to { transform: rotate(360deg); }
+}
+.fx-roll {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fx-roll 0.9s linear infinite;
+}
+.fx-paused .fx-box,
+.fx-paused .fx-roll {
+  animation-play-state: paused;
+}
+@keyframes fx-wave {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+.fx-wave {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fx-wave 0.9s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx-box,
+  .fx-roll,
+  .fx-wave {
+    animation: none !important;
   }
 }

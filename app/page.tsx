@@ -5,7 +5,9 @@ import Hero from "@/components/home/Hero";
 import Problem from "@/components/home/Problem";
 import LossExplorer from "@/components/home/LossExplorer";
 import AuditStory from "@/components/home/AuditStory";
-import Verticals from "@/components/home/Verticals";
+import OfferTabs from "@/components/offers/OfferTabs";
+import Flagships from "@/components/offers/Flagships";
+import Benefits from "@/components/offers/Benefits";
 import GlobeSection from "@/components/home/GlobeSection";
 import NineStages from "@/components/home/NineStages";
 import Evidence from "@/components/home/Evidence";
@@ -60,20 +62,32 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-white py-20 sm:py-24" aria-label="Four verticals">
+      <section id="offers" className="bg-white scroll-mt-20 py-20 sm:py-24" aria-label="What we offer">
         <div className="wrap">
           <SectionHead
             align="split"
             n="04"
-            tag="Capability"
-            title={["Four verticals.", [{ t: "One engineering ", tone: "engine" }, { t: "standard.", tone: "engine" }]]}
-            lead="The team that assesses your plant is the team that builds the fix — control, AI, immersion and hardware under one roof. Depending on the diagnosed constraint, a solution may combine multiple disciplines."
+            tag="What we offer"
+            title={["Four verticals.", [{ t: "One engineering standard.", tone: "engine" }]]}
+            lead="AI and machine learning, PLC and SCADA level industrial automation, immersive AR / VR / XR and hardware engineering. The team that assesses your plant is the team that builds the fix."
+            aside={<TextLink href="/solutions">Everything we offer</TextLink>}
           />
-          <Verticals />
-        </div>
-      </section>
+          <OfferTabs />
 
-      <GlobeSection n="05" />
+          <div className="mt-20 border-t border-line pt-14">
+            <SectionHead
+              align="split"
+              tag="Flagship solutions"
+              title={["Intelligence for", [{ t: "real industry.", tone: "signal" }]]}
+              lead="Same people. Smarter tools. Greater impact. Our verticals working together on the plant floor, for production, maintenance and training."
+            />
+            <div className="mt-4">
+              <Flagships />
+            </div>
+            <Benefits />
+          </div>
+        </div>
+      </section>      <GlobeSection n="05" />
 
       <section className="bg-white py-20 sm:py-24" aria-label="The method">
         <div className="wrap">

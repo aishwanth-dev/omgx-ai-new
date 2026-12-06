@@ -59,9 +59,9 @@ export const PAGES: Record<PageKey, PageDef> = {
     changeFrequency: "monthly",
   },
   "/solutions": {
-    name: "Verticals: AI, automation, immersive and hardware",
+    name: "What we offer: AI, industrial automation, AR/VR/XR and hardware",
     description:
-      "Industrial automation, applied AI, immersive digital twins and embedded hardware — engineered as one system for real production environments.",
+      "What OMGX AI offers: AI agents and machine learning, PLC / SCADA industrial automation and robotics, AR / VR / XR training and maintenance, and hardware engineering. Includes agentic ANDON / SCADA, XR maintenance glasses and a VR training studio.",
     schema: "CollectionPage",
     priority: 0.8,
     changeFrequency: "monthly",

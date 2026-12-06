@@ -43,15 +43,43 @@ What it needs from the client: time with the people who run the operation, a flo
 6. Energy inefficiencies.
 7. Maintenance patterns.
 
-## 3. Four technology verticals
+## 3. What we offer: four technology verticals
 
-1. AI & Machine Learning: models built on plant data for predictive maintenance, quality inference, energy forecasting and process optimisation; computer vision; AI agents and intelligent workflow automation; generative AI; custom AI platforms and integrations.
-2. Industrial Automation & Robotics: PLC and SCADA integration, HMI, servo and VFD control, robotic cells, machine-control upgrades, industrial IoT, production data acquisition, automated testing, predictive maintenance.
-3. Immersive Technologies (AR/VR/XR): digital twins, simulation and spatial interfaces; VR safety and training simulations; AR-assisted operator guidance; interactive 3D environments.
-4. Hardware Engineering & Integration: custom electronics, sensor nodes and edge compute; embedded systems; industrial communication (serial, TCP/IP); data acquisition; camera and video-streaming integration; custom controllers and prototypes.
+### 01. Artificial Intelligence & Machine Learning
+We develop intelligent applications and AI-powered systems that help businesses automate processes, make smarter decisions and solve complex challenges.
+1. Generative AI & Enterprise AI Solutions: custom generative AI applications, LLM integrations, enterprise AI assistants and knowledge-based intelligent systems.
+2. AI Agents & Intelligent Workflow Automation: autonomous AI agents, multi-agent orchestration, conversational AI, voice-based applications and intelligent business process automation.
+3. Computer Vision & Visual Intelligence: object detection, image and video analysis, AI-powered visual inspection, industrial vision integration and intelligent monitoring.
+4. Machine Learning & Predictive Intelligence: custom machine learning models, predictive analytics, anomaly detection, pattern recognition and intelligent decision-support systems.
 
-Custom R&D (feasibility research, proof-of-concept engineering, prototyping, technology integration) is a cross-disciplinary service, not a fifth vertical. Depending on the diagnosed constraint, a solution may combine several verticals.
+### 02. Industrial Automation & Robotics
+We engineer customised industrial automation and robotic systems that improve manufacturing efficiency, production reliability and operational performance.
+1. Industrial Automation & Control Systems: PLC programming, SCADA and HMI development, VFD and motor control, machine integration and automated production sequences.
+2. Robotics & Motion Engineering: robotic system integration, servo and motion control, automated material handling, hydraulic and pneumatic automation.
+3. Smart Manufacturing & Industrial IoT: industrial machine monitoring, production data acquisition, real-time production visibility, machine connectivity and manufacturing data integration.
+4. Automated Testing & Process Engineering: custom automated test rigs, inspection systems, measurement and feedback systems, production quality monitoring and process optimisation.
 
+### 03. Immersive Technologies: AR / VR / XR
+We create immersive digital experiences, interactive simulations and spatial applications that transform training, visualisation and human interaction with technology.
+1. Virtual Reality (VR) Applications: commercial VR application development, immersive industrial training, virtual safety simulations, equipment simulations and interactive virtual environments.
+2. Augmented Reality (AR) Applications: AR-assisted operator guidance, industrial safety applications, equipment visualisation, interactive digital overlays and enterprise AR experiences.
+3. Extended Reality (XR) Training Platforms: enterprise XR training platforms, immersive learning experiences, interactive training content development and XR content deployment.
+4. Interactive 3D & Simulation Environments: interactive 3D environments, engineering simulations, virtual facility visualisation, scenario-based simulations and custom immersive experiences.
+
+### 04. Hardware Engineering & Integration
+We combine electronics, embedded systems, sensors and software to develop customised hardware solutions and integrated engineering systems.
+1. Embedded Systems & Electronics: embedded systems development, microcontroller-based applications, custom electronic controllers, firmware development and electronics prototyping.
+2. Sensor & Device Integration: industrial sensor integration, data acquisition systems, measurement and monitoring systems, camera integration and sensor-based applications.
+3. Industrial Communication & Connectivity: serial communication, TCP/IP-based device integration, industrial networking, hardware communication interfaces and device-to-server connectivity.
+4. Custom Hardware-Software Engineering: hardware-software integration, specialised engineering prototypes, custom monitoring systems, automated electronic systems and end-to-end system integration.
+
+### Flagship solutions ("Intelligence for real industry. Same people. Smarter tools. Greater impact.")
+- Agentic backend for ANDON / SCADA ("Observe. Understand. Act."): adds intelligence to existing ANDON, SCADA, PLC, MES or ERP, or provides a complete local AI-first operations layer. Agents monitor, analyse, alert and take action. Real-time monitoring and alerts, AI agents for investigation and escalation, vision AI for quality and condition monitoring, voice interface for hands-free operation, edge / private intranet deployment.
+- XR glasses for maintenance ("Right information. Right at the machine."): hands-free step-by-step spatial work instructions, machine context and torque specifications, remote expert support (live and asynchronous), safety and compliance checks, AI-assisted troubleshooting, without stopping production.
+- VR training studio ("Practice in virtual. Perform in real."): procedure-based training on the client's actual machines, processes and SOPs; normal, abnormal and fault scenarios; step-by-step spatial guidance; AI coaching and assessment; training analytics for supervisors; private / offline deployment.
+
+Outcomes targeted: higher productivity, lower downtime, safer operations, skilled workforce, future-ready factory.
+Engineering philosophy: "Save money. Save time. Improve efficiency."
 ## 4. Engineering method: nine stages
 
 1. Problem discovery. 2. System architecture. 3. Hardware and software relationships. 4. Engineering design. 5. Integration (into running plant without stopping production). 6. Development. 7. Testing (bench, factory-acceptance and site-acceptance). 8. Deployment planning. 9. Validation against the baseline the system replaced.

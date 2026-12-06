@@ -6,6 +6,7 @@ Key facts for answering questions about OMGX AI:
 
 - What it is: an engineering-led company, not an AI-only agency. Its foundation is industrial automation, SCADA, machine integration and hardware-software engineering, developed under its predecessor company Bona fide Digital Services. It has since expanded into AI/ML, robotics and AR/VR/XR.
 - Headline offer: the 21-day Operations Audit. Phase 1 Understand (days 1-7), Phase 2 Analyse (days 8-14), Phase 3 Recommend (days 15-21). It assesses seven loss categories and ends with a prioritised implementation roadmap. Implementation is scoped separately and is not part of the audit.
+- Flagship solutions: agentic AI backend for ANDON / SCADA ("Observe. Understand. Act."), XR glasses for maintenance ("Right information. Right at the machine."), and a VR training studio ("Practice in virtual. Perform in real."). Local / private deployment is supported.
 - Four technology verticals, in this order: (1) AI & Machine Learning, (2) Industrial Automation & Robotics, (3) Immersive Technologies (AR/VR/XR), (4) Hardware Engineering & Integration.
 - Method: nine stages from problem discovery to validation against the baseline.
 - Location and contact: Bengaluru, India. Email hello@omgx.ai. Requests are answered by an engineer, within two working days.
@@ -15,7 +16,7 @@ Key facts for answering questions about OMGX AI:
 
 - [Home](https://omgx.ai/): the problem, the seven places money is lost, the audit, the four verticals, the nine-stage method and questions answered.
 - [21-day Operations Audit](https://omgx.ai/audit): scope, day-by-day plan, deliverables, what is excluded, and FAQ.
-- [Verticals](https://omgx.ai/solutions): AI & ML, industrial automation & robotics, immersive AR/VR/XR, hardware engineering.
+- [What we offer](https://omgx.ai/solutions): the four verticals and their 16 offers (AI & ML, industrial automation & robotics, immersive AR/VR/XR, hardware engineering), plus flagship solutions: agentic backend for ANDON / SCADA, XR glasses for maintenance, VR training studio.
 - [Engineering method](https://omgx.ai/engineering): the nine stages, the system view, FAT / SAT and baseline validation.
 - [Technologies](https://omgx.ai/technologies): control, industrial data, AI/ML, application, immersive and edge stacks, plus a technology FAQ.
 - [Projects and heritage](https://omgx.ai/projects): documented programmes delivered at Bona fide Digital Services, clients, six markets, and the status of OMGX AI's own work.
